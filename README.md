@@ -67,11 +67,12 @@ A Unix-style command-line shell developed for CMPT 201.
 
 ## 📚 Currently Learning
 
-- Systems programming and operating system concepts
-- Memory management, processes, and signals in C
-- x86-64 assembly language
-- Software design and development practices
-- Improving my understanding of backend development
+- Python and object-oriented programming
+- Data structures and algorithms
+- Computer vision and object detection using OpenCV and YOLO
+- Backend development and REST APIs
+- SQL and relational databases
+- Software architecture and design principles
 
 
 
