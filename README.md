@@ -9,7 +9,7 @@ I've worked on projects ranging from a 2D Java game to a custom Unix-style shell
 
 I'm currently building my programming skills, exploring different areas of software development, and working toward a career in software engineering.
 
-Since my projects are school related i cant post them publicly but can provide them upon request!
+Note: Due to university academic integrity policies, the source code for my academic projects is kept in private repositories. Access may be provided upon request!
 
 ## 🚀 Featured Projects
 
